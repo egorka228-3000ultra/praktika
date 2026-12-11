@@ -1,0 +1,16 @@
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\bin\Debug\net8.0\SMART_OFFICE.exe
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\bin\Debug\net8.0\SMART_OFFICE.deps.json
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\bin\Debug\net8.0\SMART_OFFICE.runtimeconfig.json
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\bin\Debug\net8.0\SMART_OFFICE.runtimeconfig.dev.json
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\bin\Debug\net8.0\SMART_OFFICE.dll
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\bin\Debug\net8.0\SMART_OFFICE.pdb
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.AssemblyInfo.cs
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.dll
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\refint\SMART_OFFICE.dll
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.pdb
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OFFICE.genruntimeconfig.cache
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\ref\SMART_OFFICE.dll
+C:\Users\Student\Desktop\я делал\SMART_OFFICE\obj\Debug\net8.0\SMART_OF.E7C4DE7A.Up2Date

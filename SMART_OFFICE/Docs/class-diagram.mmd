@@ -1,0 +1,47 @@
+classDiagram
+	class Product {
+		<<abstract>>
+		+Id string
+		+Sku string
+		+Name string
+		+UnitPrice decimal
+		+Quantity int
+		+ReorderLevel int
+		+GetInventoryValue() decimal
+		+IncreaseStock(amount)
+		+DecreaseStock(amount)
+		+UpdateDetails(name, price, reorderLevel)
+	}
+	class StandardProduct
+	class PerishableProduct {
+		+ExpirationDate DateOnly
+		+GetInventoryValue() decimal
+	}
+	class StockOperation
+	class DashboardSummary
+	class IProductRepository {
+		<<interface>>
+		+GetAll()
+		+FindById(id)
+		+Add(product)
+		+Remove(id)
+	}
+	class InMemoryProductRepository
+	class IStockService {
+		<<interface>>
+		+SearchProducts(query)
+		+ReceiveStock(id, quantity)
+		+SellStock(id, quantity)
+		+GetLowStockProducts()
+	}
+	class StockService
+	class ConsoleUserInterface
+	Product <|-- StandardProduct
+	Product <|-- PerishableProduct
+	IProductRepository <|.. InMemoryProductRepository
+	IStockService <|.. StockService
+	StockService --> IProductRepository
+	StockService --> Product
+	StockService --> StockOperation
+	StockService --> DashboardSummary
+	ConsoleUserInterface --> IStockService

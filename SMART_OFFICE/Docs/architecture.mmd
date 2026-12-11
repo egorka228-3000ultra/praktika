@@ -1,0 +1,10 @@
+flowchart LR
+	User[Пользователь] --> UI[UI / ConsoleUserInterface]
+	UI --> Service[IStockService]
+	Service -. реализация .-> Stock[Services / StockService]
+	Stock --> RepoContract[IProductRepository]
+	RepoContract -. реализация .-> Repo[Data / InMemoryProductRepository]
+	Repo --> Models[Models / Product и производные]
+	Stock --> History[StockOperation / журнал в памяти]
+	Data[DemoData] --> Repo
+	Tests[Tests / SmokeTests] --> Stock
